@@ -1,0 +1,6 @@
+torch>=2.0.0
+transformer-lens>=1.14.0
+jaxtyping
+einops
+pandas
+tqdm
